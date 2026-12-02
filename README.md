@@ -171,8 +171,7 @@ My personal space for projects, experiments, and things I'm currently building.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hungdeniubeo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" alt="Hung's GitHub stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=hungdeniubeo&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="Hung's contribution streak" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=hungdeniubeo&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="Hung's contribution streak" />
 
 </div>
 
